@@ -94,9 +94,9 @@ sonarqube:
 
 image_build:
   stage: handle_image
-  image: docker:29.5.3-dind
+  image: docker:29.10.2-dind
   services:
-    - name: docker:29.5.3-dind
+    - name: docker:29.10.2-dind
       alias: docker
   variables:
     DOCKER_AUTH_CONFIG: >
